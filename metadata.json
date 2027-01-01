@@ -1,0 +1,8 @@
+{
+  "name": "Future",
+  "description": "Your personal record hub for certificates, attendance history, projects, and future goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

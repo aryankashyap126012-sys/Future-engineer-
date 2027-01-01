@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_certificates">Certs</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_goals">Goals</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="local_storage_notice">Saved locally on this device</string>
+    <string name="load_sample_data">Load sample profile</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="cd_hero_banner">Architectural editorial background</string>
+    <string name="cd_profile_avatar">User profile photo</string>
+    <string name="cd_certificate_bg">Embossed certificate paper texture</string>
+    <string name="cd_pick_photo">Choose photo from gallery</string>
+</resources>
